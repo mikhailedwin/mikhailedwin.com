@@ -1,24 +1,24 @@
 {
- "generated": "2026-11-29T14:46:02Z",
+ "generated": "2026-12-02T00:42:35Z",
  "rows": [
   {
    "sym": "US3Y",
    "asof": "11/27/2026",
-   "stale": false,
+   "stale": true,
    "val": 4.72,
    "chg": 0.08
   },
   {
    "sym": "US5Y",
    "asof": "11/27/2026",
-   "stale": false,
+   "stale": true,
    "val": 4.74,
    "chg": 0.09
   },
   {
    "sym": "US10Y",
    "asof": "11/27/2026",
-   "stale": false,
+   "stale": true,
    "val": 4.94,
    "chg": 0.09
   }
