@@ -1,26 +1,26 @@
 {
- "generated": "2026-12-27T12:21:14Z",
+ "generated": "2026-12-29T14:12:47Z",
  "rows": [
   {
    "sym": "US3Y",
-   "asof": "12/24/2026",
+   "asof": "12/28/2026",
    "stale": false,
    "val": 4.85,
-   "chg": -0.01
+   "chg": 0.0
   },
   {
    "sym": "US5Y",
-   "asof": "12/24/2026",
+   "asof": "12/28/2026",
    "stale": false,
-   "val": 4.86,
-   "chg": -0.01
+   "val": 4.87,
+   "chg": 0.01
   },
   {
    "sym": "US10Y",
-   "asof": "12/24/2026",
+   "asof": "12/28/2026",
    "stale": false,
    "val": 5.04,
-   "chg": 0.01
+   "chg": 0.0
   }
  ]
 }
